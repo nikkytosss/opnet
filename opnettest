@@ -1,0 +1,6 @@
+# One command. That's it.
+$ claude mcp add opnet-bob --transport http https://ai.opnet.org/mcp
+ 
+✓ Added MCP server opnet-bob
+ 
+# Ask Claude about OPNet and Bob will help.
